@@ -1,0 +1,14 @@
+# The visualization style guide (visualizations/viz_style_guide.py) is built
+# around a dark canvas: transparent Plotly backgrounds, light text and a
+# dark-optimised colour palette. Pinning the theme here keeps the dashboard
+# legible regardless of the viewer's local Streamlit preference.
+[theme]
+base = "dark"
+primaryColor = "#1a73e8"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = "#1e1e2e"
+textColor = "#fafafa"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

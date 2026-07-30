@@ -1,0 +1,852 @@
+STATE,EVENT_TYPE,total_events,total_casualties,total_damage
+Alabama,Dense Fog,3,20,580000.0
+Alabama,Drought,6,0,0.0
+Alabama,Extreme Cold/Wind Chill,23,1,0.0
+Alabama,Flash Flood,28,0,3077000.0
+Alabama,Funnel Cloud,11,0,0.0
+Alabama,Hail,273,0,333000.0
+Alabama,Heat,64,4,0.0
+Alabama,Heavy Rain,3,0,5000.0
+Alabama,High Wind,19,1,65000.0
+Alabama,Ice Storm,9,0,3810000.0
+Alabama,Lightning,22,11,222000.0
+Alabama,Sleet,10,0,0.0
+Alabama,Thunderstorm Wind,428,14,7485500.0
+Alabama,Tornado,52,192,37295000.0
+Alabama,Tropical Storm,4,0,10000.0
+Alabama,Waterspout,11,0,0.0
+Alabama,Wildfire,1,0,0.0
+Alabama,Winter Storm,41,0,502000.0
+Alaska,Avalanche,11,10,754000.0
+Alaska,Blizzard,55,0,0.0
+Alaska,Extreme Cold/Wind Chill,22,2,0.0
+Alaska,Flash Flood,4,0,5000.0
+Alaska,Flood,14,0,105000.0
+Alaska,Heat,1,1,0.0
+Alaska,Heavy Snow,47,3,61000.0
+Alaska,High Wind,309,4,8351500.0
+Alaska,Ice Storm,8,0,33000.0
+Alaska,Storm Surge/Tide,2,0,510000.0
+Alaska,Waterspout,2,0,0.0
+Alaska,Wildfire,1,9,250000.0
+Alaska,Winter Storm,17,2,26000.0
+American Samoa,Flash Flood,3,0,440000.0
+American Samoa,Flood,6,0,0.0
+American Samoa,High Surf,6,0,150000.0
+American Samoa,High Wind,1,0,50000.0
+American Samoa,Rip Current,11,1,0.0
+American Samoa,Tropical Storm,1,0,0.0
+Arizona,Dust Storm,12,6,80000.0
+Arizona,Flash Flood,36,1,13290000.0
+Arizona,Flood,19,0,153000.0
+Arizona,Funnel Cloud,6,0,0.0
+Arizona,Hail,26,0,0.0
+Arizona,Heavy Rain,11,0,0.0
+Arizona,Heavy Snow,20,0,0.0
+Arizona,High Wind,27,0,0.0
+Arizona,Lightning,12,22,55000.0
+Arizona,Thunderstorm Wind,53,8,2442000.0
+Arizona,Wildfire,14,0,50000.0
+Arizona,Winter Storm,27,18,0.0
+Arkansas,Drought,45,0,0.0
+Arkansas,Extreme Cold/Wind Chill,3,0,750000.0
+Arkansas,Flash Flood,53,0,2370000.0
+Arkansas,Flood,7,0,3000.0
+Arkansas,Funnel Cloud,1,0,0.0
+Arkansas,Hail,291,0,611610.0
+Arkansas,Heat,1,1,0.0
+Arkansas,Heavy Snow,34,0,200000.0
+Arkansas,High Wind,1,0,20000.0
+Arkansas,Ice Storm,87,0,525025000.0
+Arkansas,Lightning,5,2,10000.0
+Arkansas,Thunderstorm Wind,509,15,5237800.0
+Arkansas,Tornado,42,12,1282000.0
+Arkansas,Winter Storm,102,1,2100000.0
+California,Blizzard,1,0,20000.0
+California,Dense Fog,72,48,696000.0
+California,Drought,8,0,0.0
+California,Dust Storm,3,0,0.0
+California,Extreme Cold/Wind Chill,24,0,0.0
+California,Flash Flood,38,4,5033000.0
+California,Flood,71,8,440000.0
+California,Frost/Freeze,31,0,0.0
+California,Funnel Cloud,16,0,0.0
+California,Hail,33,9,5225100.0
+California,Heat,45,133,0.0
+California,Heavy Rain,50,15,4310000.0
+California,Heavy Snow,141,0,40000.0
+California,High Surf,32,15,252500.0
+California,High Wind,159,31,5820000.0
+California,Lightning,24,12,299000.0
+California,Rip Current,11,15,0.0
+California,Thunderstorm Wind,30,2,391500.0
+California,Tornado,9,0,98000.0
+California,Waterspout,4,0,0.0
+California,Wildfire,32,47,580202200.0
+California,Winter Storm,39,16,75000.0
+Colorado,Avalanche,3,3,0.0
+Colorado,Drought,9,0,0.0
+Colorado,Flash Flood,21,1,277000.0
+Colorado,Flood,14,0,20000.0
+Colorado,Funnel Cloud,8,0,0.0
+Colorado,Hail,301,0,20000000.0
+Colorado,Heat,4,0,0.0
+Colorado,Heavy Snow,154,0,0.0
+Colorado,High Wind,216,9,1604000.0
+Colorado,Lightning,37,18,2910000.0
+Colorado,Thunderstorm Wind,128,7,163000.0
+Colorado,Tornado,60,2,816000.0
+Colorado,Wildfire,49,0,15040000.0
+Colorado,Winter Storm,159,0,0.0
+Connecticut,Cold/Wind Chill,4,0,0.0
+Connecticut,Excessive Heat,4,0,0.0
+Connecticut,Extreme Cold/Wind Chill,16,0,0.0
+Connecticut,Flash Flood,17,0,6135000.0
+Connecticut,Flood,4,0,0.0
+Connecticut,Funnel Cloud,2,0,0.0
+Connecticut,Hail,19,0,1000.0
+Connecticut,Heavy Rain,15,0,0.0
+Connecticut,Heavy Snow,15,0,0.0
+Connecticut,High Wind,17,1,135000.0
+Connecticut,Lightning,9,18,65000.0
+Connecticut,Strong Wind,4,0,0.0
+Connecticut,Thunderstorm Wind,36,10,309000.0
+Connecticut,Tornado,1,0,5000.0
+Connecticut,Winter Storm,15,0,81000.0
+Connecticut,Winter Weather,3,0,0.0
+Delaware,Cold/Wind Chill,4,0,0.0
+Delaware,Dense Fog,2,0,0.0
+Delaware,Drought,4,0,0.0
+Delaware,Dust Storm,1,0,0.0
+Delaware,Excessive Heat,4,0,0.0
+Delaware,Flash Flood,7,0,0.0
+Delaware,Flood,9,0,0.0
+Delaware,Freezing Fog,3,0,0.0
+Delaware,Frost/Freeze,1,0,0.0
+Delaware,Hail,2,0,0.0
+Delaware,Heat,8,0,0.0
+Delaware,Heavy Rain,12,0,0.0
+Delaware,Heavy Snow,13,30,0.0
+Delaware,High Wind,31,0,50000.0
+Delaware,Lightning,7,0,116000.0
+Delaware,Sleet,1,0,0.0
+Delaware,Thunderstorm Wind,11,0,0.0
+Delaware,Wildfire,1,0,0.0
+Delaware,Winter Storm,5,25,0.0
+District Of Columbia,Excessive Heat,1,0,0.0
+District Of Columbia,Extreme Cold/Wind Chill,2,0,0.0
+District Of Columbia,Hail,3,0,0.0
+District Of Columbia,Heat,4,1,0.0
+District Of Columbia,Heavy Rain,5,0,0.0
+District Of Columbia,High Wind,2,0,20000.0
+District Of Columbia,Strong Wind,3,2,0.0
+District Of Columbia,Thunderstorm Wind,4,0,1022500.0
+District Of Columbia,Winter Storm,2,0,0.0
+District Of Columbia,Winter Weather,3,0,0.0
+Florida,Dense Fog,39,0,0.0
+Florida,Extreme Cold/Wind Chill,8,0,2000000.0
+Florida,Flash Flood,42,0,4590500.0
+Florida,Flood,36,0,964225000.0
+Florida,Frost/Freeze,97,0,5500000.0
+Florida,Funnel Cloud,56,0,0.0
+Florida,Hail,159,0,320000.0
+Florida,Heat,6,0,0.0
+Florida,Heavy Rain,1,0,0.0
+Florida,High Wind,4,1,150000.0
+Florida,Hurricane (Typhoon),25,0,5050000.0
+Florida,Lightning,60,43,6089000.0
+Florida,Rip Current,9,11,0.0
+Florida,Sleet,2,0,0.0
+Florida,Thunderstorm Wind,366,14,8475650.0
+Florida,Tornado,78,1,7884500.0
+Florida,Tropical Storm,27,0,50000.0
+Florida,Waterspout,176,0,35000.0
+Florida,Wildfire,53,2,1905000.0
+Georgia,Drought,669,0,306722320.0
+Georgia,Extreme Cold/Wind Chill,394,0,0.0
+Georgia,Flash Flood,20,0,2070000.0
+Georgia,Flood,26,0,131000.0
+Georgia,Funnel Cloud,10,0,0.0
+Georgia,Hail,245,0,7400.0
+Georgia,Heavy Snow,40,0,0.0
+Georgia,High Wind,10,0,86800.0
+Georgia,Ice Storm,122,1,50020190.0
+Georgia,Lightning,68,80,7902500.0
+Georgia,Strong Wind,8,13,12000.0
+Georgia,Thunderstorm Wind,445,4,18527750.0
+Georgia,Tornado,33,237,39236000.0
+Georgia,Wildfire,1,0,0.0
+Georgia,Winter Storm,95,0,0.0
+Georgia,Winter Weather,25,0,0.0
+Guam,Flood,20,0,0.0
+Guam,Funnel Cloud,11,0,0.0
+Guam,High Wind,2,1,50000.0
+Guam,Hurricane (Typhoon),2,0,570000.0
+Guam,Lightning,4,0,90000.0
+Guam,Rip Current,6,11,0.0
+Guam,Tropical Storm,4,0,650000.0
+Guam,Waterspout,7,0,0.0
+Hawaii,Drought,41,0,0.0
+Hawaii,Flash Flood,4,0,70000000.0
+Hawaii,Flood,42,0,400000.0
+Hawaii,Funnel Cloud,1,0,0.0
+Hawaii,High Surf,205,0,0.0
+Hawaii,High Wind,21,0,0.0
+Hawaii,Waterspout,4,0,0.0
+Hawaii,Wildfire,10,1,230000.0
+Idaho,Avalanche,1,1,1000.0
+Idaho,Blizzard,10,1,0.0
+Idaho,Flash Flood,1,0,15000.0
+Idaho,Flood,3,0,70000.0
+Idaho,Funnel Cloud,3,0,0.0
+Idaho,Hail,24,0,82000.0
+Idaho,Heavy Snow,74,0,20000.0
+Idaho,High Wind,20,0,131000.0
+Idaho,Lightning,2,0,170000.0
+Idaho,Thunderstorm Wind,35,2,3912100.0
+Idaho,Tornado,14,1,3460000.0
+Idaho,Wildfire,17,0,1170000.0
+Idaho,Winter Storm,28,2,85000.0
+Illinois,Blizzard,10,0,0.0
+Illinois,Cold/Wind Chill,13,0,0.0
+Illinois,Dense Fog,50,0,0.0
+Illinois,Extreme Cold/Wind Chill,76,2,0.0
+Illinois,Flash Flood,70,4,2695000.0
+Illinois,Flood,68,1,210000.0
+Illinois,Frost/Freeze,38,0,0.0
+Illinois,Funnel Cloud,13,0,0.0
+Illinois,Hail,347,0,12479000.0
+Illinois,Heat,9,0,0.0
+Illinois,Heavy Snow,175,10,0.0
+Illinois,High Wind,19,0,0.0
+Illinois,Ice Storm,24,1,0.0
+Illinois,Lightning,18,4,258000.0
+Illinois,Thunderstorm Wind,530,12,6378500.0
+Illinois,Tornado,58,8,890000.0
+Illinois,Winter Storm,175,4,0.0
+Illinois,Winter Weather,27,0,0.0
+Indiana,Blizzard,2,0,0.0
+Indiana,Dense Fog,6,0,0.0
+Indiana,Extreme Cold/Wind Chill,6,0,0.0
+Indiana,Flash Flood,61,1,319000.0
+Indiana,Flood,86,0,500000.0
+Indiana,Frost/Freeze,6,0,0.0
+Indiana,Funnel Cloud,1,0,0.0
+Indiana,Hail,205,0,75000000.0
+Indiana,Heat,1,1,0.0
+Indiana,Heavy Snow,138,0,0.0
+Indiana,High Wind,20,0,100000.0
+Indiana,Ice Storm,19,0,0.0
+Indiana,Lightning,24,0,2256000.0
+Indiana,Thunderstorm Wind,432,20,10354500.0
+Indiana,Tornado,15,3,1797000.0
+Indiana,Winter Storm,9,0,0.0
+Indiana,Winter Weather,6,0,0.0
+Iowa,Blizzard,101,0,2465000.0
+Iowa,Cold/Wind Chill,21,0,0.0
+Iowa,Dense Fog,37,0,0.0
+Iowa,Drought,97,0,311040000.0
+Iowa,Extreme Cold/Wind Chill,80,1,0.0
+Iowa,Flash Flood,66,1,10477000.0
+Iowa,Flood,115,2,4400000.0
+Iowa,Funnel Cloud,14,0,0.0
+Iowa,Hail,469,0,10621500.0
+Iowa,Heat,11,0,0.0
+Iowa,Heavy Rain,5,0,0.0
+Iowa,Heavy Snow,147,0,115000.0
+Iowa,High Wind,50,0,1060020.0
+Iowa,Ice Storm,33,0,553000.0
+Iowa,Lightning,25,1,563000.0
+Iowa,Strong Wind,1,7,5000.0
+Iowa,Thunderstorm Wind,415,1,15464000.0
+Iowa,Tornado,51,27,4705600.0
+Iowa,Winter Storm,296,0,1571900.0
+Iowa,Winter Weather,12,0,0.0
+Kansas,Dense Fog,5,5,0.0
+Kansas,Drought,52,0,61850000.0
+Kansas,Extreme Cold/Wind Chill,100,0,0.0
+Kansas,Flash Flood,63,0,250000.0
+Kansas,Flood,13,0,0.0
+Kansas,Funnel Cloud,3,0,0.0
+Kansas,Hail,946,5,32177000.0
+Kansas,Heat,67,16,0.0
+Kansas,Heavy Snow,110,1,260000.0
+Kansas,High Wind,113,3,191150.0
+Kansas,Ice Storm,3,0,0.0
+Kansas,Lightning,25,2,824500.0
+Kansas,Thunderstorm Wind,744,5,8749800.0
+Kansas,Tornado,70,37,76919000.0
+Kansas,Winter Storm,89,8,0.0
+Kentucky,Cold/Wind Chill,8,0,0.0
+Kentucky,Dense Fog,32,0,0.0
+Kentucky,Excessive Heat,16,0,0.0
+Kentucky,Extreme Cold/Wind Chill,30,0,0.0
+Kentucky,Flash Flood,157,2,17784000.0
+Kentucky,Flood,60,0,11000.0
+Kentucky,Frost/Freeze,22,0,0.0
+Kentucky,Funnel Cloud,4,0,0.0
+Kentucky,Hail,176,0,80000.0
+Kentucky,Heat,1,65,0.0
+Kentucky,Heavy Rain,9,0,0.0
+Kentucky,Heavy Snow,95,0,0.0
+Kentucky,High Wind,67,0,101000.0
+Kentucky,Ice Storm,12,0,25000.0
+Kentucky,Lightning,9,5,135000.0
+Kentucky,Thunderstorm Wind,545,9,2805000.0
+Kentucky,Tornado,24,47,122706000.0
+Kentucky,Wildfire,1,0,0.0
+Kentucky,Winter Storm,61,0,0.0
+Kentucky,Winter Weather,2,0,0.0
+Louisiana,Dense Fog,2,1,15000.0
+Louisiana,Drought,54,0,350447000.0
+Louisiana,Flash Flood,19,0,148000.0
+Louisiana,Flood,3,0,30000.0
+Louisiana,Hail,206,0,65105000.0
+Louisiana,Heat,41,12,0.0
+Louisiana,High Wind,8,2,575000.0
+Louisiana,Ice Storm,35,4,133370000.0
+Louisiana,Lightning,20,4,687000.0
+Louisiana,Thunderstorm Wind,347,0,6375100.0
+Louisiana,Tornado,50,60,37653750.0
+Louisiana,Waterspout,4,2,20000.0
+Maine,Blizzard,8,0,0.0
+Maine,Coastal Flood,2,0,0.0
+Maine,Extreme Cold/Wind Chill,98,0,0.0
+Maine,Flash Flood,14,0,1814000.0
+Maine,Flood,25,0,1000000.0
+Maine,Hail,33,0,0.0
+Maine,Heavy Snow,182,0,0.0
+Maine,High Wind,50,0,0.0
+Maine,Ice Storm,2,0,0.0
+Maine,Lightning,21,12,164000.0
+Maine,Strong Wind,115,1,1200000.0
+Maine,Thunderstorm Wind,32,1,30000.0
+Maine,Tornado,2,0,0.0
+Maine,Waterspout,2,0,0.0
+Maine,Winter Storm,111,0,0.0
+Maine,Winter Weather,31,0,0.0
+Maryland,Cold/Wind Chill,5,0,0.0
+Maryland,Dense Fog,3,0,0.0
+Maryland,Drought,5,0,0.0
+Maryland,Excessive Heat,20,2,0.0
+Maryland,Extreme Cold/Wind Chill,56,0,0.0
+Maryland,Flash Flood,42,0,2452000.0
+Maryland,Flood,3,0,0.0
+Maryland,Funnel Cloud,6,0,0.0
+Maryland,Hail,73,0,570000.0
+Maryland,Heat,59,0,0.0
+Maryland,Heavy Rain,125,1,0.0
+Maryland,Heavy Snow,18,0,0.0
+Maryland,High Wind,46,2,285000.0
+Maryland,Ice Storm,8,0,0.0
+Maryland,Lightning,39,17,1834300.0
+Maryland,Sleet,1,0,0.0
+Maryland,Storm Surge/Tide,2,0,0.0
+Maryland,Strong Wind,26,0,60000.0
+Maryland,Thunderstorm Wind,129,1,1108100.0
+Maryland,Tornado,10,1,1037000.0
+Maryland,Waterspout,1,0,0.0
+Maryland,Winter Storm,73,2,20000.0
+Maryland,Winter Weather,24,0,0.0
+Massachusetts,Cold/Wind Chill,5,0,0.0
+Massachusetts,Excessive Heat,5,0,0.0
+Massachusetts,Extreme Cold/Wind Chill,1,0,0.0
+Massachusetts,Flash Flood,19,0,254000.0
+Massachusetts,Flood,8,0,0.0
+Massachusetts,Funnel Cloud,2,0,0.0
+Massachusetts,Hail,43,0,10000.0
+Massachusetts,Heavy Rain,24,0,0.0
+Massachusetts,Heavy Snow,65,0,0.0
+Massachusetts,High Wind,38,0,50000.0
+Massachusetts,Lightning,9,5,20000.0
+Massachusetts,Strong Wind,131,0,0.0
+Massachusetts,Thunderstorm Wind,56,4,290000.0
+Massachusetts,Tornado,1,0,0.0
+Massachusetts,Waterspout,1,0,0.0
+Massachusetts,Winter Storm,6,0,53000.0
+Massachusetts,Winter Weather,13,0,0.0
+Michigan,Blizzard,3,0,0.0
+Michigan,Dense Fog,11,0,0.0
+Michigan,Excessive Heat,17,0,0.0
+Michigan,Extreme Cold/Wind Chill,17,0,475000.0
+Michigan,Flash Flood,47,0,23940000.0
+Michigan,Flood,24,0,720000.0
+Michigan,Hail,245,0,7000000.0
+Michigan,Heavy Rain,3,0,970000.0
+Michigan,Heavy Snow,253,1,2085000.0
+Michigan,High Wind,8,0,45000.0
+Michigan,Lightning,30,18,3243000.0
+Michigan,Thunderstorm Wind,226,11,12688500.0
+Michigan,Tornado,6,0,205000.0
+Michigan,Wildfire,1,0,0.0
+Michigan,Winter Storm,140,0,50000.0
+Minnesota,Blizzard,45,0,0.0
+Minnesota,Drought,24,0,0.0
+Minnesota,Flash Flood,31,1,32881000.0
+Minnesota,Flood,18,0,30231000.0
+Minnesota,Funnel Cloud,9,0,0.0
+Minnesota,Hail,408,0,8407700.0
+Minnesota,Heavy Snow,100,0,75000.0
+Minnesota,High Wind,59,0,100000.0
+Minnesota,Ice Storm,12,0,20020.0
+Minnesota,Lightning,12,1,204000.0
+Minnesota,Thunderstorm Wind,155,1,3083250.0
+Minnesota,Tornado,33,20,21300000.0
+Minnesota,Winter Storm,111,0,0.0
+Mississippi,Extreme Cold/Wind Chill,1,1,0.0
+Mississippi,Flash Flood,24,0,487000.0
+Mississippi,Flood,1,0,1000.0
+Mississippi,Funnel Cloud,6,0,0.0
+Mississippi,Hail,227,0,439000.0
+Mississippi,Heat,22,16,0.0
+Mississippi,Heavy Snow,42,0,1065000.0
+Mississippi,High Wind,15,2,74000.0
+Mississippi,Ice Storm,28,0,340000.0
+Mississippi,Lightning,4,1,53010.0
+Mississippi,Sleet,3,0,0.0
+Mississippi,Thunderstorm Wind,520,12,5763800.0
+Mississippi,Tornado,30,24,2887250.0
+Mississippi,Winter Storm,11,0,10000.0
+Missouri,Cold/Wind Chill,2,0,0.0
+Missouri,Dense Fog,4,0,0.0
+Missouri,Drought,105,0,0.0
+Missouri,Extreme Cold/Wind Chill,155,1,230000.0
+Missouri,Flash Flood,95,2,109735000.0
+Missouri,Flood,29,0,0.0
+Missouri,Frost/Freeze,11,0,0.0
+Missouri,Funnel Cloud,8,0,0.0
+Missouri,Hail,496,0,2076930.0
+Missouri,Heat,167,283,0.0
+Missouri,Heavy Rain,1,0,0.0
+Missouri,Heavy Snow,107,0,450000.0
+Missouri,High Wind,16,0,270000.0
+Missouri,Ice Storm,37,0,10000.0
+Missouri,Lightning,10,4,191000.0
+Missouri,Thunderstorm Wind,596,6,7089000.0
+Missouri,Tornado,28,0,5988000.0
+Missouri,Wildfire,18,5,1510000.0
+Missouri,Winter Storm,109,0,0.0
+Missouri,Winter Weather,21,0,0.0
+Montana,Avalanche,2,1,0.0
+Montana,Blizzard,56,0,0.0
+Montana,Dust Storm,1,9,0.0
+Montana,Extreme Cold/Wind Chill,14,0,0.0
+Montana,Flash Flood,9,0,30000.0
+Montana,Funnel Cloud,7,0,0.0
+Montana,Hail,390,0,1325000.0
+Montana,Heavy Rain,3,0,0.0
+Montana,Heavy Snow,143,0,14000.0
+Montana,High Wind,122,2,171000.0
+Montana,Ice Storm,13,0,0.0
+Montana,Storm Surge/Tide,1,0,0.0
+Montana,Thunderstorm Wind,168,4,1555000.0
+Montana,Tornado,10,0,0.0
+Montana,Waterspout,1,0,0.0
+Montana,Wildfire,23,30,5350000.0
+Montana,Winter Storm,39,0,3306700.0
+Nebraska,Blizzard,4,0,0.0
+Nebraska,Drought,42,0,240000000.0
+Nebraska,Extreme Cold/Wind Chill,84,0,0.0
+Nebraska,Flash Flood,34,0,10806000.0
+Nebraska,Flood,15,0,9750000.0
+Nebraska,Funnel Cloud,16,0,0.0
+Nebraska,Hail,662,1,68377500.0
+Nebraska,Heavy Rain,3,0,2900000.0
+Nebraska,Heavy Snow,25,0,0.0
+Nebraska,High Wind,37,0,142000.0
+Nebraska,Lightning,14,0,915500.0
+Nebraska,Thunderstorm Wind,293,0,39079700.0
+Nebraska,Tornado,65,2,6338000.0
+Nebraska,Winter Storm,211,1,190000.0
+Nevada,Blizzard,2,0,0.0
+Nevada,Dense Fog,6,0,0.0
+Nevada,Dust Devil,1,0,1000.0
+Nevada,Dust Storm,1,15,80000.0
+Nevada,Flash Flood,6,0,221000.0
+Nevada,Flood,2,0,0.0
+Nevada,Hail,4,0,0.0
+Nevada,Heavy Snow,64,0,0.0
+Nevada,High Wind,55,0,661000.0
+Nevada,Lightning,2,0,0.0
+Nevada,Thunderstorm Wind,7,0,37000.0
+Nevada,Tornado,2,0,0.0
+New Hampshire,Debris Flow,1,0,0.0
+New Hampshire,Extreme Cold/Wind Chill,60,0,0.0
+New Hampshire,Flash Flood,4,0,15000.0
+New Hampshire,Flood,14,0,0.0
+New Hampshire,Hail,10,0,0.0
+New Hampshire,Heavy Rain,1,0,0.0
+New Hampshire,Heavy Snow,126,0,0.0
+New Hampshire,High Wind,14,0,0.0
+New Hampshire,Lightning,9,6,820000.0
+New Hampshire,Strong Wind,88,1,0.0
+New Hampshire,Thunderstorm Wind,12,1,0.0
+New Hampshire,Winter Weather,24,0,0.0
+New Jersey,Coastal Flood,4,0,0.0
+New Jersey,Cold/Wind Chill,20,0,0.0
+New Jersey,Drought,20,0,0.0
+New Jersey,Extreme Cold/Wind Chill,18,0,0.0
+New Jersey,Flash Flood,49,0,179100000.0
+New Jersey,Flood,33,0,0.0
+New Jersey,Freezing Fog,8,0,0.0
+New Jersey,Funnel Cloud,3,0,0.0
+New Jersey,Hail,15,0,0.0
+New Jersey,Heat,60,0,0.0
+New Jersey,Heavy Rain,87,0,0.0
+New Jersey,Heavy Snow,110,4,0.0
+New Jersey,High Wind,150,14,875000.0
+New Jersey,Ice Storm,2,0,0.0
+New Jersey,Lightning,56,4,544000.0
+New Jersey,Rip Current,2,3,0.0
+New Jersey,Sleet,12,0,0.0
+New Jersey,Thunderstorm Wind,74,13,3950000.0
+New Jersey,Wildfire,6,0,0.0
+New Jersey,Winter Storm,46,0,0.0
+New Jersey,Winter Weather,6,0,0.0
+New Mexico,Drought,153,0,0.0
+New Mexico,Dust Devil,1,0,5000.0
+New Mexico,Dust Storm,2,0,30000.0
+New Mexico,Excessive Heat,44,0,0.0
+New Mexico,Flash Flood,39,0,190000.0
+New Mexico,Funnel Cloud,3,0,0.0
+New Mexico,Hail,65,0,5000.0
+New Mexico,Heavy Snow,9,0,20000.0
+New Mexico,High Wind,42,0,245000.0
+New Mexico,Ice Storm,1,0,50000.0
+New Mexico,Lightning,4,1,90000.0
+New Mexico,Thunderstorm Wind,18,2,180000.0
+New Mexico,Tornado,5,0,0.0
+New Mexico,Wildfire,3,0,1503200000.0
+New Mexico,Winter Storm,30,0,0.0
+New York,Avalanche,1,6,0.0
+New York,Cold/Wind Chill,42,0,0.0
+New York,Debris Flow,1,0,500000.0
+New York,Dense Fog,1,1,0.0
+New York,Excessive Heat,24,0,0.0
+New York,Extreme Cold/Wind Chill,78,3,0.0
+New York,Flash Flood,171,1,21052000.0
+New York,Flood,70,0,797000.0
+New York,Freezing Fog,1,0,0.0
+New York,Funnel Cloud,4,0,0.0
+New York,Hail,160,1,2360000.0
+New York,Heavy Rain,52,0,5000.0
+New York,Heavy Snow,267,0,48182000.0
+New York,High Wind,95,9,4104000.0
+New York,Ice Storm,21,0,0.0
+New York,Lake-Effect Snow,1,0,5000.0
+New York,Lightning,38,24,245000.0
+New York,Seiche,1,0,50000.0
+New York,Thunderstorm Wind,356,21,12386000.0
+New York,Tornado,5,2,370000.0
+New York,Winter Storm,204,1,2239000.0
+New York,Winter Weather,83,0,268000.0
+North Carolina,Cold/Wind Chill,1,1,0.0
+North Carolina,Dense Fog,6,15,0.0
+North Carolina,Drought,116,0,0.0
+North Carolina,Extreme Cold/Wind Chill,29,0,0.0
+North Carolina,Flash Flood,82,0,7550000.0
+North Carolina,Flood,6,3,0.0
+North Carolina,Frost/Freeze,1,0,0.0
+North Carolina,Funnel Cloud,2,0,0.0
+North Carolina,Hail,345,0,2586000.0
+North Carolina,Heavy Rain,3,3,55000.0
+North Carolina,Heavy Snow,263,0,0.0
+North Carolina,High Wind,79,5,206000.0
+North Carolina,Ice Storm,17,0,0.0
+North Carolina,Lightning,25,11,688000.0
+North Carolina,Rip Current,3,4,0.0
+North Carolina,Strong Wind,35,2,7000.0
+North Carolina,Thunderstorm Wind,418,8,1724600.0
+North Carolina,Tornado,24,1,915000.0
+North Carolina,Waterspout,1,0,15000.0
+North Carolina,Wildfire,5,0,0.0
+North Carolina,Winter Storm,194,0,45000.0
+North Carolina,Winter Weather,56,0,0.0
+North Dakota,Blizzard,84,0,10000.0
+North Dakota,Extreme Cold/Wind Chill,1,1,0.0
+North Dakota,Flash Flood,44,2,135700000.0
+North Dakota,Flood,12,0,54500000.0
+North Dakota,Funnel Cloud,12,0,0.0
+North Dakota,Hail,342,1,0.0
+North Dakota,Heavy Snow,24,0,125000.0
+North Dakota,High Wind,63,22,3100000.0
+North Dakota,Ice Storm,8,0,0.0
+North Dakota,Lightning,9,0,60000.0
+North Dakota,Thunderstorm Wind,105,2,18844500.0
+North Dakota,Tornado,36,3,155000.0
+North Dakota,Winter Storm,227,7,92000.0
+Ohio,Cold/Wind Chill,18,0,0.0
+Ohio,Dense Fog,3,33,400000.0
+Ohio,Excessive Heat,36,0,0.0
+Ohio,Extreme Cold/Wind Chill,27,0,250000.0
+Ohio,Flash Flood,153,0,8812000.0
+Ohio,Flood,59,6,190000.0
+Ohio,Funnel Cloud,1,0,0.0
+Ohio,Hail,195,0,1970000.0
+Ohio,Heavy Rain,17,0,0.0
+Ohio,Heavy Snow,107,0,3470000.0
+Ohio,High Wind,106,16,4820000.0
+Ohio,Ice Storm,26,0,250000.0
+Ohio,Lightning,16,8,640000.0
+Ohio,Thunderstorm Wind,547,20,16617000.0
+Ohio,Tornado,27,108,21777000.0
+Ohio,Waterspout,11,0,10000.0
+Ohio,Winter Storm,69,0,3125000.0
+Oklahoma,Drought,48,0,399840000.0
+Oklahoma,Extreme Cold/Wind Chill,2,2,0.0
+Oklahoma,Flash Flood,112,3,21148700.0
+Oklahoma,Flood,25,0,0.0
+Oklahoma,Funnel Cloud,6,0,0.0
+Oklahoma,Hail,655,0,8671600.0
+Oklahoma,Heat,3,3,0.0
+Oklahoma,Heavy Snow,122,0,6700000.0
+Oklahoma,High Wind,3,0,0.0
+Oklahoma,Ice Storm,85,0,75590000.0
+Oklahoma,Lightning,32,5,591700.0
+Oklahoma,Thunderstorm Wind,551,4,8757170.0
+Oklahoma,Tornado,46,7,2196000.0
+Oklahoma,Wildfire,7,3,1950000.0
+Oklahoma,Winter Storm,88,0,1875000.0
+Oklahoma,Winter Weather,11,0,0.0
+Oregon,Extreme Cold/Wind Chill,44,0,0.0
+Oregon,Flash Flood,1,0,10000.0
+Oregon,Flood,8,0,1000000.0
+Oregon,Funnel Cloud,1,0,0.0
+Oregon,Hail,11,0,0.0
+Oregon,Heavy Rain,1,0,4000.0
+Oregon,Heavy Snow,55,6,120000.0
+Oregon,High Wind,85,2,844000.0
+Oregon,Lightning,11,1,145000.0
+Oregon,Thunderstorm Wind,6,0,5000.0
+Oregon,Tornado,3,1,120000.0
+Oregon,Wildfire,36,0,0.0
+Oregon,Winter Storm,10,9,185000.0
+Pennsylvania,Cold/Wind Chill,10,0,0.0
+Pennsylvania,Drought,11,0,0.0
+Pennsylvania,Excessive Heat,9,0,0.0
+Pennsylvania,Extreme Cold/Wind Chill,8,2,0.0
+Pennsylvania,Flash Flood,129,4,25226000.0
+Pennsylvania,Flood,18,0,5100000.0
+Pennsylvania,Funnel Cloud,4,0,0.0
+Pennsylvania,Hail,148,0,10000.0
+Pennsylvania,Heat,27,17,0.0
+Pennsylvania,Heavy Rain,25,0,0.0
+Pennsylvania,Heavy Snow,199,0,2090000.0
+Pennsylvania,High Wind,182,6,2567400.0
+Pennsylvania,Ice Storm,37,0,0.0
+Pennsylvania,Lightning,38,12,536000.0
+Pennsylvania,Sleet,5,0,0.0
+Pennsylvania,Thunderstorm Wind,342,0,2522000.0
+Pennsylvania,Tornado,6,0,5000.0
+Pennsylvania,Waterspout,4,0,0.0
+Pennsylvania,Wildfire,6,0,0.0
+Pennsylvania,Winter Storm,135,0,430000.0
+Pennsylvania,Winter Weather,10,0,0.0
+Puerto Rico,Drought,8,0,0.0
+Puerto Rico,Extreme Cold/Wind Chill,7,0,0.0
+Puerto Rico,Flash Flood,23,0,305000.0
+Puerto Rico,Flood,21,0,22000.0
+Puerto Rico,Funnel Cloud,5,0,0.0
+Puerto Rico,Hail,5,0,5000.0
+Puerto Rico,Heavy Rain,3,7,0.0
+Puerto Rico,High Surf,1,4,0.0
+Puerto Rico,High Wind,2,0,0.0
+Puerto Rico,Hurricane (Typhoon),13,0,501000.0
+Puerto Rico,Lightning,1,1,0.0
+Puerto Rico,Rip Current,1,1,0.0
+Puerto Rico,Strong Wind,5,0,0.0
+Puerto Rico,Thunderstorm Wind,10,1,20000.0
+Puerto Rico,Tornado,2,0,5000.0
+Puerto Rico,Waterspout,11,0,0.0
+Puerto Rico,Wildfire,1,0,2000000.0
+Rhode Island,Cold/Wind Chill,2,0,0.0
+Rhode Island,Excessive Heat,1,0,0.0
+Rhode Island,Flash Flood,2,0,0.0
+Rhode Island,Hail,10,0,0.0
+Rhode Island,Heavy Rain,5,0,0.0
+Rhode Island,Heavy Snow,13,0,0.0
+Rhode Island,High Wind,11,2,0.0
+Rhode Island,Lightning,4,0,45000.0
+Rhode Island,Strong Wind,30,0,8000.0
+Rhode Island,Thunderstorm Wind,6,0,15000.0
+Rhode Island,Tornado,1,0,0.0
+Rhode Island,Winter Weather,2,0,0.0
+South Carolina,Cold/Wind Chill,7,7,0.0
+South Carolina,Drought,105,0,0.0
+South Carolina,Extreme Cold/Wind Chill,15,0,0.0
+South Carolina,Flash Flood,35,2,2885000.0
+South Carolina,Flood,5,0,0.0
+South Carolina,Funnel Cloud,2,0,0.0
+South Carolina,Hail,160,2,30172000.0
+South Carolina,Heat,1,1,0.0
+South Carolina,Heavy Rain,2,0,0.0
+South Carolina,Heavy Snow,71,0,0.0
+South Carolina,High Wind,12,0,0.0
+South Carolina,Ice Storm,20,0,0.0
+South Carolina,Lightning,18,3,1125000.0
+South Carolina,Strong Wind,17,0,0.0
+South Carolina,Thunderstorm Wind,290,14,758000.0
+South Carolina,Tornado,21,7,515000.0
+South Carolina,Tropical Storm,8,0,0.0
+South Carolina,Winter Storm,8,0,0.0
+South Carolina,Winter Weather,31,0,0.0
+South Dakota,Blizzard,125,0,1500000.0
+South Dakota,Drought,72,0,0.0
+South Dakota,Flash Flood,5,0,0.0
+South Dakota,Hail,442,0,6818000.0
+South Dakota,Heavy Snow,52,0,89000.0
+South Dakota,High Wind,195,1,545070.0
+South Dakota,Ice Storm,13,0,0.0
+South Dakota,Lightning,9,0,181000.0
+South Dakota,Thunderstorm Wind,236,18,21274000.0
+South Dakota,Tornado,18,0,290000.0
+South Dakota,Wildfire,38,2,55000.0
+South Dakota,Winter Storm,118,0,0.0
+Tennessee,Extreme Cold/Wind Chill,1,1,0.0
+Tennessee,Flash Flood,77,0,230000.0
+Tennessee,Flood,3,0,0.0
+Tennessee,Hail,173,0,511070.0
+Tennessee,Heavy Snow,24,0,0.0
+Tennessee,High Wind,15,0,125000.0
+Tennessee,Lightning,14,3,1276000.0
+Tennessee,Thunderstorm Wind,559,9,5162500.0
+Tennessee,Tornado,27,6,2202000.0
+Tennessee,Winter Storm,154,0,200000.0
+Texas,Dense Fog,1,4,75000.0
+Texas,Drought,636,0,768888000.0
+Texas,Flash Flood,440,21,33124000.0
+Texas,Flood,36,0,180000.0
+Texas,Funnel Cloud,27,0,0.0
+Texas,Hail,1423,1,76627000.0
+Texas,Heat,252,71,0.0
+Texas,Heavy Rain,26,0,0.0
+Texas,Heavy Snow,60,2,50000.0
+Texas,High Wind,86,1,1072000.0
+Texas,Ice Storm,83,0,155675000.0
+Texas,Lightning,13,24,194500.0
+Texas,Thunderstorm Wind,803,17,24625400.0
+Texas,Tornado,154,97,19552500.0
+Texas,Waterspout,2,0,0.0
+Texas,Wildfire,4,2,55000.0
+Texas,Winter Storm,242,4,1025000.0
+Utah,Avalanche,6,7,0.0
+Utah,Flash Flood,11,0,679000.0
+Utah,Flood,2,0,0.0
+Utah,Funnel Cloud,3,0,0.0
+Utah,Hail,21,0,11000.0
+Utah,Heavy Snow,62,11,80000.0
+Utah,High Wind,22,2,2776000.0
+Utah,Lightning,10,15,413500.0
+Utah,Thunderstorm Wind,15,0,74000.0
+Utah,Tornado,5,0,101000.0
+Utah,Wildfire,11,0,0.0
+Utah,Winter Storm,30,4,40000.0
+Vermont,Excessive Heat,2,0,0.0
+Vermont,Extreme Cold/Wind Chill,2,0,0.0
+Vermont,Flash Flood,34,0,3209000.0
+Vermont,Flood,7,0,18000.0
+Vermont,Hail,15,0,0.0
+Vermont,Heavy Snow,2,0,0.0
+Vermont,High Wind,17,0,310000.0
+Vermont,Lightning,3,1,75000.0
+Vermont,Strong Wind,4,0,10000.0
+Vermont,Thunderstorm Wind,19,1,414000.0
+Vermont,Winter Storm,88,0,1294000.0
+Vermont,Winter Weather,113,3,519000.0
+Virgin Islands,Extreme Cold/Wind Chill,3,0,0.0
+Virgin Islands,Flood,2,0,0.0
+Virgin Islands,Funnel Cloud,1,0,0.0
+Virgin Islands,Hail,1,0,0.0
+Virgin Islands,High Surf,1,0,10000.0
+Virgin Islands,High Wind,1,0,0.0
+Virgin Islands,Hurricane (Typhoon),2,0,200000.0
+Virgin Islands,Strong Wind,3,0,0.0
+Virgin Islands,Waterspout,6,0,0.0
+Virgin Islands,Wildfire,1,0,0.0
+Virginia,Cold/Wind Chill,4,0,0.0
+Virginia,Drought,2,0,0.0
+Virginia,Dust Devil,1,0,3000.0
+Virginia,Excessive Heat,31,0,0.0
+Virginia,Extreme Cold/Wind Chill,96,1,0.0
+Virginia,Flash Flood,145,7,1365000.0
+Virginia,Flood,6,0,3000.0
+Virginia,Funnel Cloud,4,0,0.0
+Virginia,Hail,253,0,1464500.0
+Virginia,Heat,90,0,0.0
+Virginia,Heavy Rain,147,0,153000.0
+Virginia,Heavy Snow,23,0,0.0
+Virginia,High Wind,83,11,780000.0
+Virginia,Ice Storm,68,2,665000.0
+Virginia,Lightning,53,13,1517400.0
+Virginia,Strong Wind,33,5,22000.0
+Virginia,Thunderstorm Wind,341,6,4288500.0
+Virginia,Tornado,12,1,555500.0
+Virginia,Waterspout,14,0,0.0
+Virginia,Wildfire,6,0,0.0
+Virginia,Winter Storm,234,12,160000.0
+Virginia,Winter Weather,49,0,0.0
+Washington,Avalanche,2,2,0.0
+Washington,Dense Fog,1,0,50000.0
+Washington,Flash Flood,2,0,80000.0
+Washington,Flood,4,0,50000.0
+Washington,Funnel Cloud,5,0,0.0
+Washington,Hail,6,0,22000.0
+Washington,Heavy Rain,3,15,93000.0
+Washington,Heavy Snow,58,0,65000.0
+Washington,High Wind,75,4,5544000.0
+Washington,Lightning,3,1,1001500.0
+Washington,Storm Surge/Tide,1,1,650000.0
+Washington,Thunderstorm Wind,18,1,361000.0
+Washington,Tornado,3,0,110000.0
+Washington,Wildfire,4,0,3300000.0
+Washington,Winter Storm,6,0,0.0
+West Virginia,Cold/Wind Chill,68,0,0.0
+West Virginia,Excessive Heat,143,0,0.0
+West Virginia,Extreme Cold/Wind Chill,118,0,0.0
+West Virginia,Flash Flood,94,3,9477900.0
+West Virginia,Flood,13,0,1525000.0
+West Virginia,Frost/Freeze,3,0,0.0
+West Virginia,Hail,60,0,3000.0
+West Virginia,Heat,32,0,0.0
+West Virginia,Heavy Rain,74,1,0.0
+West Virginia,Heavy Snow,80,0,0.0
+West Virginia,High Wind,158,0,157000.0
+West Virginia,Ice Storm,12,0,20000.0
+West Virginia,Lightning,1,0,75000.0
+West Virginia,Strong Wind,11,0,0.0
+West Virginia,Thunderstorm Wind,170,3,1462500.0
+West Virginia,Tornado,4,0,561000.0
+West Virginia,Wildfire,6,0,0.0
+West Virginia,Winter Storm,57,0,0.0
+West Virginia,Winter Weather,19,0,0.0
+Wisconsin,Cold/Wind Chill,2,0,0.0
+Wisconsin,Dense Fog,192,1,0.0
+Wisconsin,Excessive Heat,21,0,0.0
+Wisconsin,Extreme Cold/Wind Chill,1,0,10000.0
+Wisconsin,Flash Flood,70,6,86558850.0
+Wisconsin,Flood,49,0,278000.0
+Wisconsin,Frost/Freeze,23,0,0.0
+Wisconsin,Funnel Cloud,17,0,0.0
+Wisconsin,Hail,360,38,128596050.0
+Wisconsin,Heavy Rain,21,0,0.0
+Wisconsin,Heavy Snow,125,0,0.0
+Wisconsin,Lightning,29,5,669000.0
+Wisconsin,Strong Wind,87,0,32000.0
+Wisconsin,Thunderstorm Wind,237,6,11556350.0
+Wisconsin,Tornado,21,16,8580000.0
+Wisconsin,Waterspout,1,0,0.0
+Wisconsin,Wildfire,2,0,45000.0
+Wisconsin,Winter Storm,77,0,0.0
+Wyoming,Avalanche,3,3,0.0
+Wyoming,Blizzard,14,0,787000.0
+Wyoming,Flash Flood,4,0,20000.0
+Wyoming,Flood,1,0,0.0
+Wyoming,Funnel Cloud,1,0,0.0
+Wyoming,Hail,115,1,818000.0
+Wyoming,Heavy Snow,32,0,1000.0
+Wyoming,High Wind,56,3,305000.0
+Wyoming,Lightning,1,5,0.0
+Wyoming,Thunderstorm Wind,35,11,146000.0
+Wyoming,Tornado,5,0,30000.0
+Wyoming,Wildfire,14,2,0.0
+Wyoming,Winter Storm,82,27,475000.0
