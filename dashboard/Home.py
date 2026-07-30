@@ -2,7 +2,10 @@
 Phase 3 -- NOAA Storm Events Dashboard
 Main Streamlit entry point: headline KPIs and a guide to the analysis pages.
 
-Run with: streamlit run dashboard/app.py
+The file is named Home.py rather than app.py because Streamlit derives the
+first sidebar navigation label from the entry point's filename.
+
+Run with: streamlit run dashboard/Home.py
 """
 
 import os

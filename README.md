@@ -19,7 +19,7 @@ frequency, economic cost, and human harm each peak in different months, differen
 states, and different event types. Every view in the dashboard is built to make that
 divergence visible.
 
-![Total storm damage by state](docs/figures/choropleth_damage.png)
+![NOAA Storm Events Dashboard — home page](docs/figures/dashboard_home.png)
 
 ---
 
@@ -44,6 +44,11 @@ divergence visible.
   people with **no recorded property damage** at all. Planning for one risk does not
   cover the other.
 
+![Total storm damage by state](docs/figures/choropleth_damage.png)
+
+*Cost concentrates where the storms aren't: New Mexico (bright) leads on damage while
+Texas leads on frequency.*
+
 <p align="center">
   <img src="docs/figures/monthly_damage.png" width="49%" alt="Monthly damage, property vs crop">
   <img src="docs/figures/event_count_heatmap.png" width="49%" alt="Month by event type heatmap">
@@ -58,7 +63,7 @@ divergence visible.
 pip install -r requirements.txt
 
 # 2. Launch the dashboard (the cleaned dataset ships with the repo)
-streamlit run dashboard/app.py
+streamlit run dashboard/Home.py
 ```
 
 The dashboard opens at `http://localhost:8501`.
@@ -102,6 +107,11 @@ pytest
 Sidebar filters for **state**, **event type**, and **season** are held in
 `st.session_state`, so a selection made on one page stays applied across all of them.
 
+![Hierarchical drill-down page](docs/figures/dashboard_sunburst.png)
+
+*Hierarchical Drill-Down: a State → Event Type sunburst, with the shared filters and
+record count in the sidebar.*
+
 <p align="center">
   <img src="docs/figures/choropleth_events.png" width="49%" alt="Events by state">
   <img src="docs/figures/choropleth_casualties.png" width="49%" alt="Casualties by state">
@@ -141,7 +151,7 @@ page. All three scales are perceptually uniform and colourblind-safe.
 ```text
 noaa-storm-events-dashboard/
 ├── dashboard/                   # Streamlit application
-│   ├── app.py                   #   Entry point: KPIs + navigation
+│   ├── Home.py                  #   Entry point: KPIs + navigation
 │   ├── utils.py                 #   Shared data loading, filters, design system
 │   └── pages/                   #   1_Overview · 2_Geospatial · 3_Event_Deep_Dive · 4_Hierarchical
 ├── visualizations/              # Six reusable chart modules + style guide
